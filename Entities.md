@@ -6,16 +6,27 @@ User
 - **bmi**: _float_
 - **bmr**: _float_
 
+User_preferences
+- **user_id**: _int_
+- **excluded_ingredient_id**: _int_
+
+Ingredients
+- **id**: _int_
+- **name**: _string_
+
 Recipes
 - **id**: _int_
 - **category**: _string_
 - **type**: _string_
 - **is_warm**: _bool_
 - **flavour**: _string_
+- **is_public**: _bool_
+- **author_id**: _int_       //jeśli is_public == false: author_id = null
 
-LocalRecipes
-- **id**: _int_
-- 
+Recipe_ingredients
+- recipe_id: int
+- ingredient_id: int
+- quantity: float
 
 CookingHistory
 - **id**: _int_
@@ -24,7 +35,7 @@ CookingHistory
 - **portions**: _int_
 - **date**: _date_
 
-Ingredients
+
 
 
 Fridges
@@ -33,13 +44,9 @@ Fridges
 ShoppingLists
 
 
-User_references
-- **user_id**: _int_
-- **excluded_ingredient_id**: _int_
-
-
 
 ISSUES:
 - ikony do skladniokow i dan: czy chcemy trzymac linki w bazie czy wsystkie ikony trzymac na froncie
 - bmi, bmr: liczymy na froncie od nowa, czy trzymamy obecne bmi na backendzie
 - https://vertabelo.com/blog/many-to-many-relationship/
+- zrobić vege gluten itp jako ingredient, ktory moznaby wykluczyc
