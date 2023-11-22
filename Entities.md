@@ -6,13 +6,16 @@ Users
 - **bmi**: _float_
 - **bmr**: _float_
 
+
 UserPreferences          _(N:N holder)_
 - **user_id**: _int_
 - **excluded_ingredient_id**: _int_
 
+
 Ingredients
 - **id**: _int_
 - **name**: _string_
+
 
 Recipes
 - **id**: _int_
@@ -22,6 +25,7 @@ Recipes
 - **flavour**: _string_
 - **is_public**: _bool_
 - **author_id**: _int_       //jeśli is_public == false: author_id = null
+
 
 RecipeIngredients        _(N:N holder)_
 - **recipe_id**: _int_
@@ -35,10 +39,12 @@ CookingHistory
 - **portions**: _int_
 - **date**: _date_
 
+
 FridgesElements          _(N:N holder)_
 - **user_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
+
 
 ShoppingListsElements    _(N:N holder)_
 - **user_id**: _int_
