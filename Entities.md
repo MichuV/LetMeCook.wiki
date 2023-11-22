@@ -1,4 +1,4 @@
-User
+Users
 - **id**: _int_
 - **login**: _string_
 - **password**: _string_
@@ -6,7 +6,7 @@ User
 - **bmi**: _float_
 - **bmr**: _float_
 
-User_preferences
+UserPreferences          _(N:N holder)_
 - **user_id**: _int_
 - **excluded_ingredient_id**: _int_
 
@@ -23,7 +23,7 @@ Recipes
 - **is_public**: _bool_
 - **author_id**: _int_       //jeśli is_public == false: author_id = null
 
-Recipe_ingredients
+RecipeIngredients        _(N:N holder)_
 - **recipe_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
@@ -35,11 +35,15 @@ CookingHistory
 - **portions**: _int_
 - **date**: _date_
 
-Fridges
+FridgesElements          _(N:N holder)_
+- **user_id**: _int_
+- **ingredient_id**: _int_
+- **quantity**: _float_
 
-
-ShoppingLists
-
+ShoppingListsElements    _(N:N holder)_
+- **user_id**: _int_
+- **ingredient_id**: _int_
+- **quantity**: _float_
 
 
 
@@ -48,3 +52,4 @@ ISSUES:
 - bmi, bmr: liczymy na froncie od nowa, czy trzymamy obecne bmi na backendzie
 - https://vertabelo.com/blog/many-to-many-relationship/
 - zrobić vege gluten itp jako ingredient, ktory moznaby wykluczyc
+- dylemat takich samych tabel lodówki i listy zakupów. Trzeba by zrobić pole bool i funkcje sumowania ilości składnika i łączenia w jedno pole
