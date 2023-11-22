@@ -24,9 +24,9 @@ Recipes
 - **author_id**: _int_       //jeśli is_public == false: author_id = null
 
 Recipe_ingredients
-- recipe_id: int
-- ingredient_id: int
-- quantity: float
+- **recipe_id**: _int_
+- **ingredient_id**: _int_
+- **quantity**: _float_
 
 CookingHistory
 - **id**: _int_
@@ -35,13 +35,11 @@ CookingHistory
 - **portions**: _int_
 - **date**: _date_
 
-
-
-
 Fridges
 
 
 ShoppingLists
+
 
 
 
