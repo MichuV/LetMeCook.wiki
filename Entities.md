@@ -17,6 +17,7 @@ UserPreferences          _(N:N holder)_
 Ingredients
 - **id**: _int_
 - **name**: _string_
+- **unit**: _string_
 
 
 
