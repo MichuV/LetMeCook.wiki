@@ -12,49 +12,43 @@ UserInfos
 - **weight**: _float_
 - **age**: _int_
 
-UserPreferences          _(N:N holder)_
-- **user_id**: _int_
-- **excluded_ingredient_id**: _int_
-
-
-
 Ingredients          _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
-- **id**: _int_
+- **id**: _int_, **PK**
 - **name**: _string_
 - **unit_name**: _string_
 - **icon_link**: _string_
 
-
-
 Recipes
-- **id**: _int_
+- **id**: _int_, **PK**
 - **category**: _string_
 - **type**: _string_
 - **is_warm**: _bool_
 - **flavour**: _string_
 - **icon_link**: _string_
 - **is_public**: _bool_
-- **author_id**: _int_       //jeśli is_public == false: author_id = null
+- **author_id**: _int_, **FK**    //jeśli is_public == false: author_id = null
 
+CookingHistory
+- **id**: _int_, **PK**
+- **user_id**: _int_, **FK**
+- **recipe_id**: _int_, **FK**
+- **portions**: _int_
+- **date**: _date_
+
+*********************************************************************************************
 
 FavouriteRecipes     _(N:N holder)_
 - **user_id**: _int_
 - **recipe_id**: _int_
-
 
 RecipeIngredients        _(N:N holder)_
 - **recipe_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
 
-CookingHistory
-- **id**: _int_
+UserPreferences          _(N:N holder)_
 - **user_id**: _int_
-- **recipe_id**: _int_
-- **portions**: _int_
-- **date**: _date_
-
-
+- **excluded_ingredient_id**: _int_
 
 Storerooms                  _(N:N holder)_
 - **user_id**: _int_
