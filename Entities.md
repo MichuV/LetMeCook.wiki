@@ -38,6 +38,10 @@ Recipes
 - **author_id**: _int_       //jeśli is_public == false: author_id = null
 
 
+FavouriteRecipes     _(N:N holder)_
+- **user_id**: _int_
+- **recipe_id**: _int_
+
 
 RecipeIngredients        _(N:N holder)_
 - **recipe_id**: _int_
