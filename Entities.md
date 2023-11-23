@@ -20,6 +20,12 @@ Ingredient    --      _zawiera także ingredients: vege, gluten itp, aby łatwo 
 - **unit_name**: _string_
 - **icon_link**: _string_
 
+Storerooms                  _(N:N holder)_
+- **user_id**: _int_
+- **ingredient_id**: _int_
+- **quantity**: _float_
+- **is_shopping_list**: _bool_
+
 Recipe
 - **id**: _int_, **PK**
 - **category**: _string_
@@ -52,9 +58,3 @@ RecipeIngredients        _(N:N holder)_
 UserPreferences          _(N:N holder)_
 - **user_id**: _int_
 - **excluded_ingredient_id**: _int_
-
-Storerooms                  _(N:N holder)_
-- **user_id**: _int_
-- **ingredient_id**: _int_
-- **quantity**: _float_
-- **is_shopping_list**: _bool_
