@@ -1,3 +1,5 @@
+# Entities
+
 User
 - **id**: _int_, **PK**
 - **login**: _string_
@@ -55,16 +57,17 @@ Category
 - **name**: _string_
 
 *********************************************************************************************
+# N:N Holders
 
-FavouriteRecipes     _(N:N holder)_
+FavouriteRecipes
 - **user_id**: _int_
 - **recipe_id**: _int_
 
-RecipeIngredients        _(N:N holder)_
+RecipeIngredients
 - **recipe_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
 
-UserPreferences          _(N:N holder)_
+UserPreferences
 - **user_id**: _int_
 - **excluded_ingredient_id**: _int_
