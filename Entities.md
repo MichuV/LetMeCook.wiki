@@ -1,4 +1,5 @@
 # Entities
+https://lucid.app/lucidchart/invitations/accept/inv_2bc26a24-f2de-448e-a1ca-e838483a6386
 
 User
 - **id**: _int_, **PK**
