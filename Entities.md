@@ -46,16 +46,12 @@ CookingHistory
 
 
 
-FridgesElements          _(N:N holder)_
+Storerooms                  _(N:N holder)_
 - **user_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
+- **is_shopping_list**: _bool_
 
-
-ShoppingListsElements    _(N:N holder)_
-- **user_id**: _int_
-- **ingredient_id**: _int_
-- **quantity**: _float_
 
 
 
@@ -63,6 +59,4 @@ ShoppingListsElements    _(N:N holder)_
 ISSUES:
 - ikony do skladniokow i dan: czy chcemy trzymac linki w bazie czy wsystkie ikony trzymac na froncie
 - bmi, bmr: liczymy na froncie od nowa, czy trzymamy obecne bmi na backendzie
-- https://vertabelo.com/blog/many-to-many-relationship/
 - zrobić vege gluten itp jako ingredient, ktory moznaby wykluczyc
-- dylemat takich samych tabel lodówki i listy zakupów. Trzeba by zrobić pole bool i funkcje sumowania ilości składnika i łączenia w jedno pole
