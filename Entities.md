@@ -8,7 +8,7 @@ User
 - **bmr**: _float_
 
 UserInfo
-- **user**: _User_, **PK**, **FK**
+- **user**: _User_, **FK**
 - **is_male**: _bool_
 - **height**: _float_
 - **weight**: _float_
