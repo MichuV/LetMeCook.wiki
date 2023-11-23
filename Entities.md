@@ -6,7 +6,6 @@ User
 - **password**: _string_
 - **bmi**: _float_
 - **bmr**: _float_
-- **stored_ingredients**: _Ingredient, through=Storerooms_
 
 UserInfo
 - **user**: _User_, **FK**
@@ -16,6 +15,7 @@ UserInfo
 - **age**: _int_
 - **excluded_ingredients**|| _many_to_many_ : _Ingredients_
 - **favourite_recipes**|| _many_to_many_ : _Recipes_
+- **stored_ingredients**: _Ingredient, through=Storerooms_
 
 Ingredient    --      _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_, **PK**
