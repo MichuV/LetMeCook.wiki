@@ -1,31 +1,33 @@
-Users
+User
 - **id**: _int_, **PK**
 - **login**: _string_
 - **password**: _string_
 - **bmi**: _float_
 - **bmr**: _float_
 
-UserInfos
+UserInfo
 - **user_id**: _int_, **PK**, **FK**
 - **is_male**: _bool_
 - **height**: _float_
 - **weight**: _float_
 - **age**: _int_
-- favourite_recipes || _many_to_many_ : _Recipes_
+- **excluded_ingredients**|| _many_to_many_ : _Ingredients_
+- **favourite_recipes**|| _many_to_many_ : _Recipes_
 
-Ingredients    --      _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
+Ingredient    --      _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_, **PK**
 - **name**: _string_
 - **unit_name**: _string_
 - **icon_link**: _string_
 
-Recipes
+Recipe
 - **id**: _int_, **PK**
 - **category**: _string_
 - **type**: _string_
 - **is_warm**: _bool_
 - **flavour**: _string_
 - **icon_link**: _string_
+- **recipe_ingredients**|| _many_to_many_ : _Ingredients_
 - **is_public**: _bool_
 - **author_id**: _int_, **FK**    //jeśli is_public == false: author_id = null
 
