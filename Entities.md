@@ -28,12 +28,16 @@ Storerooms                  _(N:N holder)_
 
 Recipe
 - **id**: _int_, **PK**
-- **category**: _string_
-- **type**: _string_
-- **is_warm**: _bool_
-- **flavour**: _string_
-- **icon_link**: _string_
+- **name**: _string_
 - **recipe_ingredients**|| _many_to_many_ : _Ingredients_
+- **steps**: _string_
+- **is_warm**: _bool_
+- **type**: _string_
+- **category**: _string_
+- **flavour**: _string_
+- **categories**|| _many_to_many_ : _Category_
+- **flavours**|| _many_to_many_ : _Flavour_
+- **icon_link**: _string_
 - **is_public**: _bool_
 - **author_id**: _int_, **FK**    //jeśli is_public == false: author_id = null
 
@@ -43,6 +47,14 @@ CookingHistory
 - **recipe_id**: _int_, **FK**
 - **portions**: _int_
 - **date**: _date_
+
+Flavour
+- **id**: _int_, **PK**
+- **name**: _string_
+
+Category
+- **id**: _int_, **PK**
+- **name**: _string_
 
 *********************************************************************************************
 
