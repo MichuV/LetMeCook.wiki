@@ -23,6 +23,7 @@ Ingredients          _zawiera także igredients: vege, gluten itp, aby łatwo mo
 - **id**: _int_
 - **name**: _string_
 - **unit_name**: _string_
+- **icon_link**: _string_
 
 
 
@@ -32,6 +33,7 @@ Recipes
 - **type**: _string_
 - **is_warm**: _bool_
 - **flavour**: _string_
+- **icon_link**: _string_
 - **is_public**: _bool_
 - **author_id**: _int_       //jeśli is_public == false: author_id = null
 
@@ -56,10 +58,3 @@ Storerooms                  _(N:N holder)_
 - **ingredient_id**: _int_
 - **quantity**: _float_
 - **is_shopping_list**: _bool_
-
-
-
-
-
-ISSUES:
-- ikony do skladniokow i dan: czy chcemy trzymac linki w bazie czy wsystkie ikony trzymac na froncie
