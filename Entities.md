@@ -22,7 +22,7 @@ UserPreferences          _(N:N holder)_
 Ingredients          _zawiera także igredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_
 - **name**: _string_
-- **unit**: _string_
+- **unit_name**: _string_
 
 
 
@@ -63,4 +63,3 @@ Storerooms                  _(N:N holder)_
 
 ISSUES:
 - ikony do skladniokow i dan: czy chcemy trzymac linki w bazie czy wsystkie ikony trzymac na froncie
-- bmi, bmr: liczymy na froncie od nowa, czy trzymamy obecne bmi na backendzie
