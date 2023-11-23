@@ -11,6 +11,7 @@ UserInfos
 - **height**: _float_
 - **weight**: _float_
 - **age**: _int_
+- favourite_recipes: _many_to_many_
 
 Ingredients    --      _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_, **PK**
