@@ -6,6 +6,7 @@ User
 - **password**: _string_
 - **bmi**: _float_
 - **bmr**: _float_
+- **stored_ingredients**: _Ingredient, through=Storerooms_
 
 UserInfo
 - **user**: _User_, **FK**
