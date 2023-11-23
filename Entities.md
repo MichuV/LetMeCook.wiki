@@ -5,9 +5,6 @@ User
 - **id**: _int_, **PK**
 - **login**: _string_
 - **password**: _string_
-
-UserInfo
-- **user**: _User_, **FK**
 - **is_male**: _bool_
 - **height**: _float_
 - **weight**: _float_
