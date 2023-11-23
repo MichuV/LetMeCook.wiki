@@ -38,8 +38,8 @@ RecipeIngredients        _(N:N holder)_
 
 CookingHistory
 - **id**: _int_
-- **cook_id**: _int_
-- **cooked_meal**: _int_
+- **user_id**: _int_
+- **recipe_id**: _int_
 - **portions**: _int_
 - **date**: _date_
 
