@@ -14,7 +14,7 @@ UserPreferences          _(N:N holder)_
 
 
 
-Ingredients
+Ingredients          _zawiera także igredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_
 - **name**: _string_
 - **unit**: _string_
