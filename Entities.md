@@ -12,7 +12,7 @@ UserInfos
 - **weight**: _float_
 - **age**: _int_
 
-Ingredients          _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
+Ingredients    -      _zawiera także ingredients: vege, gluten itp, aby łatwo można było je wykluczyć z diety_
 - **id**: _int_, **PK**
 - **name**: _string_
 - **unit_name**: _string_
