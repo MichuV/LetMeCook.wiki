@@ -6,7 +6,12 @@ Users
 - **bmi**: _float_
 - **bmr**: _float_
 
-
+UserInfos
+- **user_id**: _int_
+- **is_male**: _bool_
+- **height**: _float_
+- **weight**: _float_
+- **age**: _int_
 
 UserPreferences          _(N:N holder)_
 - **user_id**: _int_
@@ -59,4 +64,3 @@ Storerooms                  _(N:N holder)_
 ISSUES:
 - ikony do skladniokow i dan: czy chcemy trzymac linki w bazie czy wsystkie ikony trzymac na froncie
 - bmi, bmr: liczymy na froncie od nowa, czy trzymamy obecne bmi na backendzie
-- zrobić vege gluten itp jako ingredient, ktory moznaby wykluczyc
