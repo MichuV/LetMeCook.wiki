@@ -25,6 +25,7 @@ Ingredient    --      _zawiera także ingredients: vege, gluten itp, aby łatwo 
 Recipe
 - **id**: _int_, **PK**
 - **name**: _string_
+- **ingredients**: _Ingredient, through=RecipeIngredients_
 - **steps**: _string_
 - **is_warm**: _bool_
 - **type**: _string_
