@@ -21,8 +21,8 @@ Ingredient    --      _zawiera także ingredients: vege, gluten itp, aby łatwo 
 - **icon_link**: _string_
 
 Storerooms                  _(N:N holder)_
-- **user_id**: _int_
-- **ingredient_id**: _int_
+- **user_id**: _int_, **FK**
+- **ingredient_id**: _int_, **FK**
 - **quantity**: _float_
 - **is_shopping_list**: _bool_
 
