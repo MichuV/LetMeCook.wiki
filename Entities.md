@@ -5,8 +5,6 @@ User
 - **id**: _int_, **PK**
 - **login**: _string_
 - **password**: _string_
-- **bmi**: _float_
-- **bmr**: _float_
 
 UserInfo
 - **user**: _User_, **FK**
@@ -14,6 +12,8 @@ UserInfo
 - **height**: _float_
 - **weight**: _float_
 - **age**: _int_
+- **bmi**: _float_
+- **bmr**: _float_
 - **excluded_ingredients**|| _many_to_many_ : _Ingredients_
 - **favourite_recipes**|| _many_to_many_ : _Recipes_
 - **stored_ingredients**: _Ingredient, through=Storerooms_
