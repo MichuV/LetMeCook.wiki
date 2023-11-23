@@ -59,15 +59,7 @@ Category
 *********************************************************************************************
 # N:N Holders
 
-FavouriteRecipes
-- **user_id**: _int_
-- **recipe_id**: _int_
-
 RecipeIngredients
 - **recipe_id**: _int_
 - **ingredient_id**: _int_
 - **quantity**: _float_
-
-UserPreferences
-- **user_id**: _int_
-- **excluded_ingredient_id**: _int_
