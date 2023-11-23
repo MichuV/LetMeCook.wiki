@@ -1,13 +1,12 @@
 Users
-- **id**: _int_
+- **id**: _int_, **PK**
 - **login**: _string_
 - **password**: _string_
-- **password_hash**: _string_
 - **bmi**: _float_
 - **bmr**: _float_
 
 UserInfos
-- **user_id**: _int_
+- **user_id**: _int_, **PK**, **FK**
 - **is_male**: _bool_
 - **height**: _float_
 - **weight**: _float_
