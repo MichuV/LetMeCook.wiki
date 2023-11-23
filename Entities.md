@@ -8,7 +8,7 @@ User
 - **bmr**: _float_
 
 UserInfo
-- **user_id**: _int_, **PK**, **FK**
+- **user**: _User_, **PK**, **FK**
 - **is_male**: _bool_
 - **height**: _float_
 - **weight**: _float_
@@ -32,12 +32,12 @@ Recipe
 - **flavours**|| _many_to_many_ : _Flavour_
 - **icon_link**: _string_
 - **is_public**: _bool_
-- **author_id**: _int_, **FK**    //jeśli is_public == false: author_id = null
+- **author**: _User_, **FK**    //jeśli is_public == false: author_id = null
 
 CookingHistory
 - **id**: _int_, **PK**
-- **user_id**: _int_, **FK**
-- **recipe_id**: _int_, **FK**
+- **user**: _User_, **FK**
+- **recipe**: _Recipe_, **FK**
 - **portions**: _int_
 - **date**: _date_
 
@@ -53,12 +53,12 @@ Category
 # N:N Holders
 
 RecipeIngredients
-- **recipe_id**: _int_
-- **ingredient_id**: _int_
+- **recipe**: _Recipe_, **FK**
+- **ingredient**: Ingredient, **FK**
 - **quantity**: _float_
 
 Storerooms
-- **user_id**: _int_, **FK**
-- **ingredient_id**: _int_, **FK**
+- **user**: _User_, **FK**
+- **ingredient**: Ingredient, **FK**
 - **quantity**: _float_
 - **is_shopping_list**: _bool_
