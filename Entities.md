@@ -33,8 +33,6 @@ Recipe
 - **steps**: _string_
 - **is_warm**: _bool_
 - **type**: _string_
-- **category**: _string_
-- **flavour**: _string_
 - **categories**|| _many_to_many_ : _Category_
 - **flavours**|| _many_to_many_ : _Flavour_
 - **icon_link**: _string_
