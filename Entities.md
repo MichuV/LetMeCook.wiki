@@ -11,6 +11,7 @@ User
 - **age**: _int_
 - **bmi**: _float_
 - **bmr**: _float_
+- **streak**: _int_
 - **excluded_ingredients**|| _many_to_many_ : _Ingredients_
 - **favourite_recipes**|| _many_to_many_ : _Recipes_
 - **stored_ingredients**: _Ingredient, through=Storerooms_
